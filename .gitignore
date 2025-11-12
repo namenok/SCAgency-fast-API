@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/  # Виключає ваше віртуальне оточення
+venv/
+
+# IDE files
+.idea/ # Файли налаштувань PyCharm
+
+# Logs and DB
+*.log
+*.sqlite
+*.db # Якщо ви використовували SQLite, але це гарна практика
+.env # Виключає файл з паролями! Це КРИТИЧНО!
+
+# OS files
+.DS_Store
